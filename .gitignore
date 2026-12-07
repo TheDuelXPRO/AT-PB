@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+*.db
+Q1_Sentinela/historico.txt
+Q1_Sentinela/consultas.txt
+Q1_Sentinela/saida.txt
+Q2_Conecta_brasil/historico.txt
+Q2_Conecta_brasil/rede_*.txt
